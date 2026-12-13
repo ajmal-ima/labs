@@ -25,13 +25,22 @@
   <link rel="stylesheet" href="/notebook.css" />
   <style>:root { --hl: var(--c-green); --hl-ink: var(--c-green); }</style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "labs.ajmal.science",
-    "url": "https://labs.ajmal.science/",
-    "author": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://labs.ajmal.science/#website",
+      "url": "https://labs.ajmal.science/",
+      "name": "labs.ajmal.science",
+      "inLanguage": "en-IN",
+      "author": {
+        "@id": "https://ajmal.science/#person"
+      }
+    },
+    {
       "@type": "Person",
+      "@id": "https://ajmal.science/#person",
       "name": "Ajmal Ibn Mohammed Althaf",
       "url": "https://ajmal.science/",
       "sameAs": [
@@ -40,8 +49,25 @@
         "https://www.instagram.com/ajmalqx/"
       ]
     },
-    "inLanguage": "en-IN"
-  }
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "labs.ajmal.science",
+      "url": "https://labs.ajmal.science/",
+      "author": {
+        "@id": "https://ajmal.science/#person"
+      },
+      "inLanguage": "en-IN",
+      "@id": "https://labs.ajmal.science/#webpage",
+      "isPartOf": {
+        "@id": "https://labs.ajmal.science/#website"
+      },
+      "about": {
+        "@id": "https://ajmal.science/#person"
+      }
+    }
+  ]
+}
   </script>
   
   <script defer src="/gc.js"></script>
